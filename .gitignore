@@ -1,0 +1,50 @@
+# ---- CMake / build ----
+build*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+*.cmake.user
+
+# Ninja
+.ninja_deps
+.ninja_log
+rules.ninja
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Binaries / objects ----
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+
+# ---- Boost submodule build artifacts (если Boost собирается в external/boost) ----
+external/boost/bin.v2/
+external/boost/b2.exe
+external/boost/b2
+external/boost/project-config.jam
+external/boost/bootstrap.log
+external/boost/stage/
+external/boost/dist/
